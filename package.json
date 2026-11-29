@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "chat:generate": "tsx src/utils/chat-eval/generate.ts",
     "guardrail:generate": "tsx src/utils/generate-guardrail-cases.ts",
     "guardrail:eval": "tsx src/utils/evaluate-input-guardrail.ts",
     "moderation:generate": "tsx src/utils/generate-moderation-cases.ts",
